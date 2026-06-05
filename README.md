@@ -10,7 +10,7 @@ This repository contains my submission for the Azure Cloud Fundamentals assignme
 
 | File | Description |
 |------|-------------|
-| `screenshot-azure-dashboard.png` | Azure Portal dashboard showing active subscription |
+| `assests/Dashboard screen.png` | Azure Portal dashboard showing active subscription |
 | `screenshot-resource-group.png` | Resource Group creation confirmation |
 | `summary-report.md` *(or `.pdf`)* | Region selection rationale and Shared Responsibility Model explanation |
 | `screenshot-cost-management.png` | Evidence of accessing Cost Analysis / Budgets section |
@@ -19,7 +19,7 @@ This repository contains my submission for the Azure Cloud Fundamentals assignme
 
 ## 1. Verification Screenshot
 
-`assests/Dashboard screen.png` shows the Azure Portal dashboard with an active subscription, confirming the Azure account has been successfully set up and is operational.
+![Dashboard](assests/Dashboard screen.png) shows the Azure Portal dashboard with an active subscription, confirming the Azure account has been successfully set up and is operational.
 
 ---
 
