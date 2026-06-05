@@ -19,7 +19,7 @@ This repository contains my submission for the Azure Cloud Fundamentals assignme
 
 ## 1. Verification Screenshot
 
-`screenshot-azure-dashboard.png` shows the Azure Portal dashboard with an active subscription, confirming the Azure account has been successfully set up and is operational.
+`assests/Dashboard screen.png` shows the Azure Portal dashboard with an active subscription, confirming the Azure account has been successfully set up and is operational.
 
 ---
 
