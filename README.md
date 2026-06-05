@@ -11,9 +11,9 @@ This repository contains my submission for the Azure Cloud Fundamentals assignme
 | File | Description |
 |------|-------------|
 | `assests/dashboard-screen.png` | Azure Portal dashboard showing active subscription |
-| `screenshot-resource-group.png` | Resource Group creation confirmation |
-| `summary-report.md` *(or `.pdf`)* | Region selection rationale and Shared Responsibility Model explanation |
-| `screenshot-cost-management.png` | Evidence of accessing Cost Analysis / Budgets section |
+| `assests/resource-group-screen.png` | Resource Group creation confirmation |
+| Region selection rationale and Shared Responsibility Model explanation |
+| `assests/cost-monitoring-screen.png` | Evidence of accessing Cost Analysis / Budgets section |
 
 ---
 
@@ -30,10 +30,6 @@ A Resource Group was created to logically organize and manage Azure resources fo
 > **Resource Group name and details will be added here upon final submission.**
 
 ---
-
-## 3. Summary Report
-
-See `summary-report.md` (or `.pdf`) for the full write-up. A brief overview is provided below.
 
 ### Region Chosen
 > *(To be filled in — e.g., East US, West Europe, South Africa North, etc.)*
@@ -74,6 +70,6 @@ This means that while Azure secures the foundation, I remain accountable for how
 
 ## Author
 
-> **Name:** *(Abdulsalam Olarinoye Bashir*  
+> **Name:** *Abdulsalam Olarinoye Bashir*  
 > **Course / Institution:** *Cloud Computing/3MTT*  
 > **Stage** *Mini Project 1*
